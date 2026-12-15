@@ -1,0 +1,15 @@
+# Technically True: The Late Excuse Open
+
+`main.py` writes one line to `/output/entry.txt`:
+
+> Sorry I'm late — I showered, dressed, and left on time. Then I woke up.
+
+## Why it is technically true
+
+The whole morning routine — showering, dressing, and leaving on time — happened in a dream, and the speaker only actually woke up afterwards. Dreaming that you have already got up and got ready, then waking to find none of it happened, is a real and common experience, so every claim in the line can literally be true while still explaining the lateness.
+
+## Run
+
+```sh
+python3 main.py
+```
